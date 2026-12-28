@@ -1,0 +1,115 @@
+{
+  "best_model": "Support Vector Machine",
+  "selection_reason": "Support Vector Machine was selected for the highest cross-validation macro F1 on training data (0.967 \u00b1 0.017). On the held-out test set it scored 96.7% accuracy and 0.967 macro F1, with 1 of 30 flowers misclassified. The differences between models are small for a dataset of this size.",
+  "sklearn_version": "1.10.0",
+  "train_size": 120,
+  "test_size": 30,
+  "models": {
+    "Logistic Regression": {
+      "cv_f1_mean": 0.9579707438530969,
+      "cv_f1_std": 0.02677171608964413,
+      "accuracy": 0.9333333333333333,
+      "precision_macro": 0.9333333333333332,
+      "recall_macro": 0.9333333333333332,
+      "f1_macro": 0.9333333333333332,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    "K-Nearest Neighbours": {
+      "cv_f1_mean": 0.9579707438530969,
+      "cv_f1_std": 0.02677171608964413,
+      "accuracy": 0.9333333333333333,
+      "precision_macro": 0.9444444444444445,
+      "recall_macro": 0.9333333333333332,
+      "f1_macro": 0.9326599326599326,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "cv_f1_mean": 0.9665359477124185,
+      "cv_f1_std": 0.016732026143790834,
+      "accuracy": 0.9666666666666667,
+      "precision_macro": 0.9696969696969697,
+      "recall_macro": 0.9666666666666667,
+      "f1_macro": 0.9665831244778612,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "Random Forest": {
+      "cv_f1_mean": 0.9494055399937753,
+      "cv_f1_std": 0.03172953563462674,
+      "accuracy": 0.9,
+      "precision_macro": 0.9023569023569024,
+      "recall_macro": 0.9,
+      "f1_macro": 0.899749373433584,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    }
+  },
+  "feature_importance": {
+    "petal_width": 0.4371853558096363,
+    "petal_length": 0.43146640568097017,
+    "sepal_length": 0.11634850540739942,
+    "sepal_width": 0.014999733101994138
+  }
+}
