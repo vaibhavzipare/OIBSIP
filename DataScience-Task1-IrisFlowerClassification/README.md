@@ -130,4 +130,4 @@ option, and testing on newly measured flowers.
 
 ## Author and AI assistance
 Vaibhav Satish Zipare, [github.com/vaibhavzipare/OIBSIP](https://github.com/vaibhavzipare/OIBSIP).
-The code and documentation in this project were generated with Claude (Anthropic).
+
